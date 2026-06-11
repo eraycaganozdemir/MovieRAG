@@ -1,0 +1,31 @@
+# Jupyter and IPython
+jupyter>=1.0.0
+ipython>=7.0.0
+notebook>=6.0.0
+
+# Data Processing
+pandas>=1.0.0
+numpy>=1.19.0
+
+# Machine Learning & NLP
+scikit-learn>=0.24.0
+transformers>=4.0.0
+torch>=1.9.0
+sentence-transformers>=2.0.0
+
+# LLM & RAG Frameworks
+langchain>=0.0.100
+llamaindex>=0.5.0
+
+# Vector Databases
+faiss-cpu>=1.7.0
+# Uncomment for GPU support:
+# faiss-gpu>=1.7.0
+
+# Additional
+requests>=2.26.0
+beautifulsoup4>=4.9.0
+matplotlib>=3.3.0
+seaborn>=0.11.0
+plotly>=5.0.0
+
