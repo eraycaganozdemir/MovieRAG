@@ -1,31 +1,27 @@
-# Jupyter and IPython
-jupyter>=1.0.0
-ipython>=7.0.0
-notebook>=6.0.0
+# Notebook environment
+jupyter
 
-# Data Processing
-pandas>=1.0.0
-numpy>=1.19.0
+# Data processing and visualization
+pandas
+numpy
+pyarrow          # the notebook saves the corpus as parquet
+matplotlib
+seaborn
+tqdm
 
-# Machine Learning & NLP
-scikit-learn>=0.24.0
-transformers>=4.0.0
-torch>=1.9.0
-sentence-transformers>=2.0.0
+# Retrieval and re-ranking
+sentence-transformers
+faiss-cpu        # use faiss-gpu instead if you have a CUDA-enabled FAISS build
 
-# LLM & RAG Frameworks
-langchain>=0.0.100
-llamaindex>=0.5.0
+# Generation (4-bit quantized Qwen models need a CUDA GPU)
+torch
+transformers
+accelerate
+bitsandbytes
 
-# Vector Databases
-faiss-cpu>=1.7.0
-# Uncomment for GPU support:
-# faiss-gpu>=1.7.0
-
-# Additional
-requests>=2.26.0
-beautifulsoup4>=4.9.0
-matplotlib>=3.3.0
-seaborn>=0.11.0
-plotly>=5.0.0
-
+# Evaluation (RAGAS with a local judge model)
+ragas
+datasets
+langchain
+langchain-community
+langchain-huggingface

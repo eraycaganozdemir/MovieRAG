@@ -95,18 +95,18 @@ Five failure cases were analyzed with evidence, four of them with a before/after
 
 1. Open `MovieRAG.ipynb` in Google Colab and select a GPU runtime (a T4 is enough).
 2. Upload `movies_metadata.csv` and `credits.csv` to `/content`.
-3. Run all cells. The first cells install `sentence-transformers`, `faiss-cpu`, `transformers`, `accelerate`, `bitsandbytes`, `ragas`, `datasets` and `langchain-huggingface`.
+3. Run all cells. The first cells install the dependencies (the same ones listed in `requirements.txt`).
+
+To run locally instead of Colab, use a machine with a CUDA GPU (the 4-bit Qwen models need `bitsandbytes`) and run `pip install -r requirements.txt`.
 
 All random seeds are fixed to 42.
-
-> `requirements.txt` in this repository is a broad template and lists packages the notebook does not use (for example `llamaindex`). The Colab install cells in the notebook are the accurate list.
 
 ## Files
 
 | File | Description |
 |---|---|
 | `MovieRAG.ipynb` | Data pipeline, indexing, retrieval, re-ranking, generation, ablations, evaluation, failure diary |
-| `requirements.txt` | Broad template dependency list (see note above) |
+| `requirements.txt` | Python dependencies used by the notebook |
 
 ## License
 
